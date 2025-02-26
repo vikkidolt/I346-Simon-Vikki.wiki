@@ -1,0 +1,1 @@
+![diagram-export-26 02 2025-12_24_47](https://github.com/user-attachments/assets/d96ee037-ef55-4a80-b76c-da2b78e9c76d)
