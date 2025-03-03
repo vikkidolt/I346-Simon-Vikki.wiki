@@ -3,3 +3,5 @@
 | adresse public  |   adresse sous réseau   |  
 |------------------------------|:------------------:|
 | 10.0.0.0 |10.0.10.0 | 
+
+Nous n'avons pas compris quels autres éléments ajouter au tableau.
